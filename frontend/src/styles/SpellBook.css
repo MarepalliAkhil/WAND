@@ -1,0 +1,363 @@
+.spellbook-wrapper-container {
+  min-height: 100vh;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.spellbook-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  width: 100%;
+  max-width: 1400px;
+  padding: 40px;
+  transition: opacity 0.5s ease;
+}
+
+.spellbook-layout.modal-active {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.book-section {
+  flex: 0 0 800px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  filter: drop-shadow(0 25px 45px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 20px rgba(100, 50, 200, 0.15));
+  animation: zoomIn 0.8s ease-out;
+}
+
+.info-section {
+  flex: 1;
+  text-align: left;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  color: #f1e5ac;
+}
+
+.wand-title {
+  font-size: 5rem;
+  color: gold;
+  font-family: 'Cinzel', serif;
+  margin: 0;
+  text-shadow: 0 0 20px rgba(157, 80, 187, 0.6), 0 0 10px rgba(212, 175, 55, 0.4);
+  letter-spacing: 12px;
+}
+
+.wand-divider {
+  width: 80px;
+  height: 4px;
+  background: #d4af37;
+  margin: 20px 0;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+}
+
+.wand-caption {
+  color: #d4af37;
+  font-family: 'Cinzel', serif;
+  font-size: 1.5rem;
+  margin: 0;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.magical-description {
+  margin-top: 30px;
+  font-family: 'Crimson Text', serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  opacity: 0.7;
+  max-width: 400px;
+}
+
+
+.book-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  filter: drop-shadow(0 25px 45px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 20px rgba(100, 50, 200, 0.15));
+  animation: zoomIn 0.8s ease-out;
+}
+
+/* Magical Page Styles */
+.book-page {
+  background: radial-gradient(circle at center, #2e1a4a 0%, #1a0f2e 100%);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  box-shadow: 
+    inset 0 0 50px rgba(100, 50, 200, 0.3),
+    0 0 15px rgba(212, 175, 55, 0.2);
+  color: #f1e5ac;
+  box-sizing: border-box;
+  overflow-y: auto; 
+  position: relative;
+}
+
+.book-page::before {
+  content: '✧';
+  position: absolute;
+  top: 10px; left: 10px;
+  color: #d4af37;
+  font-size: 1.5rem;
+  opacity: 0.6;
+  text-shadow: 0 0 10px #d4af37;
+}
+
+.book-page::after {
+  content: '✧';
+  position: absolute;
+  bottom: 10px; right: 10px;
+  color: #d4af37;
+  font-size: 1.5rem;
+  opacity: 0.6;
+  text-shadow: 0 0 10px #d4af37;
+}
+
+.page-title {
+  text-align: center;
+  font-family: "Cinzel", serif;
+  color: #d4af37;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  text-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+  border-bottom: 1px double rgba(212, 175, 55, 0.4);
+  padding-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.spell-name {
+  color: #d4af37;
+  font-family: "Cinzel", serif;
+  margin: 8px 0;
+  font-size: 1.2rem;
+  text-shadow: 0 0 5px rgba(212, 175, 55, 0.3);
+}
+
+.spell-description {
+  color: #c9b38c;
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.spell-category {
+  font-size: 0.75rem;
+  color: #d4af37;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.spell-btn {
+  background: rgba(212, 175, 55, 0.1);
+  color: #d4af37;
+  border: 1px solid #d4af37;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 800;
+  font-family: "Cinzel", serif;
+  width: 100%;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  backdrop-filter: blur(5px);
+}
+
+.spell-btn:hover {
+  background: #d4af37;
+  color: #1a0f2e;
+  transform: scale(1.02);
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+}
+
+/* Duplicate removed */
+
+@media (max-width: 1200px) {
+  .spellbook-layout {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .info-section {
+    text-align: center;
+    padding-right: 0;
+    margin-top: 2rem;
+  }
+}
+
+
+/* Duplicate removed */
+
+.spells-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.spell-card {
+  background: rgba(0,0,0,0.6);
+  border: 1px solid gold;
+  border-radius: 12px;
+  padding: 12px;
+  transition: 0.3s;
+}
+
+.spell-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px gold;
+}
+
+.book-page::before {
+  display: none; /* Replaced by magical corners */
+}
+
+/* Realistic central fold shadow (spine) */
+.book-page[data-density="soft"][data-page-mode="right"] {
+  box-shadow: 
+    inset 60px 0 80px -20px rgba(0,0,0,0.8), 
+    inset -5px 0 15px rgba(0,0,0,0.2);
+  border-left: 15px solid #1a0d08; /* Darker spine binding */
+}
+
+.book-page[data-density="soft"][data-page-mode="left"] {
+  box-shadow: 
+    inset -60px 0 80px -20px rgba(0,0,0,0.8), 
+    inset 5px 0 15px rgba(0,0,0,0.2);
+  border-right: 15px solid #1a0d08; /* Darker spine binding */
+}
+
+/* Cover specific */
+.book-cover {
+  background: #2a1610;
+  box-shadow: inset 0 0 30px rgba(0,0,0,0.8);
+  box-sizing: border-box;
+}
+
+.cover-inside-texture {
+  width: 100%;
+  height: 100%;
+  background-color: #1a0d08;
+  background-image: url("https://www.transparenttextures.com/patterns/dark-leather.png");
+  box-shadow: inset 0 0 60px rgba(0,0,0,0.9);
+}
+
+.cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.loading {
+  font-size: 24px;
+  color: gold;
+  font-family: "Cinzel", serif;
+  text-align: center;
+  text-shadow: 0 0 10px rgba(255,215,0,0.5);
+}
+
+.magical-seal-reverted {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #5a3c21;
+  border-radius: 50%;
+  position: relative;
+  margin: 0 auto;
+}
+
+.magical-seal-reverted::before,
+.magical-seal-reverted::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80%;
+  height: 2px;
+  background: #5a3c21;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.magical-seal-reverted::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+@keyframes magicalPulsate {
+  0% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.8; }
+}
+
+@keyframes breathe {
+  0% { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(1.1); opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 1200px) {
+  .spellbook-side-title {
+    position: static;
+    transform: none;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .spellbook-page-container {
+    flex-direction: column;
+  }
+  .book-nav-wrapper {
+    justify-content: center;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 1100px) {
+  .book-nav-wrapper {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .spellbook-page-container {
+    padding: 1rem;
+    background-image: linear-gradient(rgba(13, 1, 24, 0.95), rgba(13, 1, 24, 0.95)), url('/background.png');
+    background-size: cover;
+  }
+  
+  .book-wrapper {
+    transform: scale(0.9);
+  }
+}
+
+@media (max-width: 480px) {
+  .book-wrapper {
+    transform: scale(0.8);
+  }
+}
+@media (max-width: 768px) {
+  .spellbook-page-container {
+    background-image: linear-gradient(rgba(13, 1, 24, 0.9), rgba(13, 1, 24, 0.9)), url('/background.png');
+    background-size: cover;
+  }
+}

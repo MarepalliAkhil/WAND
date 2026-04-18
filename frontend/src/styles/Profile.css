@@ -1,0 +1,54 @@
+.profile-container {
+  max-width: 500px;
+  margin: auto;
+  margin-top: 50px;
+  padding: 30px;
+  background: rgba(26, 11, 46, 0.4);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  color: white;
+  border: 2px solid gold;
+  text-align: center;
+}
+
+.profile-container input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+.profile-container input:disabled {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ccc;
+}
+
+.profile-container button {
+  margin: 10px;
+  padding: 10px 20px;
+  background: gold;
+  color: #1a0b2e;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.profile-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+}
+
+.delete-btn {
+  background: crimson !important;
+  color: white !important;
+}
+
+.delete-btn:hover {
+  box-shadow: 0 4px 15px rgba(220, 20, 60, 0.4) !important;
+}

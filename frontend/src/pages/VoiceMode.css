@@ -1,0 +1,187 @@
+/* Voice Mode Styling - Magical AI Orb */
+.voice-mode-page {
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #1a0f2e 0%, #05020a 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    color: #f1e5ac;
+    overflow: hidden;
+    position: relative;
+    font-family: 'Cinzel', serif;
+}
+
+.voice-header {
+    text-align: center;
+    margin-bottom: 60px;
+    z-index: 10;
+}
+
+.voice-title {
+    font-size: 3rem;
+    color: gold;
+    letter-spacing: 8px;
+    text-shadow: 0 0 20px rgba(157, 80, 187, 0.6);
+    margin-bottom: 10px;
+}
+
+.voice-status {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+/* AI ORB */
+.orb-container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 20;
+}
+
+.orb-base {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #a855f7 0%, #3b82f6 50%, #1e3a8a 100%);
+    box-shadow: 
+        0 0 50px rgba(168, 85, 247, 0.5),
+        inset 0 0 30px rgba(255, 255, 255, 0.3);
+    z-index: 5;
+}
+
+.orb-aura {
+    position: absolute;
+    inset: -20px;
+    border-radius: 50%;
+    background: radial-gradient(circle at center, rgba(168, 85, 247, 0.4) 0%, transparent 70%);
+    filter: blur(20px);
+    z-index: 1;
+}
+
+.orb-ripple {
+    position: absolute;
+    inset: 0;
+    border: 2px solid var(--accent-color);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.orb-rings {
+    position: absolute;
+    inset: -50px;
+    border: 2px solid rgba(168, 85, 247, 0.2);
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.orb-particles {
+    position: absolute;
+    inset: -100px;
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* States */
+.orb-listening .orb-base {
+    animation: orb-pulse 1.5s infinite ease-in-out;
+}
+
+.orb-listening .orb-aura {
+    animation: aura-expand 2s infinite ease-out;
+    background: radial-gradient(circle at center, rgba(168, 85, 247, 0.6) 0%, transparent 70%);
+}
+
+.orb-responding .orb-base {
+    background: radial-gradient(circle at 30% 30%, #fbbf24 0%, #f59e0b 50%, #92400e 100%);
+    box-shadow: 0 0 100px rgba(251, 191, 36, 0.8);
+    transform: scale(1.1);
+}
+
+@keyframes orb-pulse {
+    0% { transform: scale(1); box-shadow: 0 0 50px rgba(168, 85, 247, 0.5); }
+    50% { transform: scale(1.05); box-shadow: 0 0 80px rgba(168, 85, 247, 0.8); }
+    100% { transform: scale(1); box-shadow: 0 0 50px rgba(168, 85, 247, 0.5); }
+}
+
+@keyframes aura-expand {
+    0% { transform: scale(0.8); opacity: 0; }
+    50% { opacity: 0.5; }
+    100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* Transcript */
+.transcript-container {
+    margin-top: 50px;
+    min-height: 100px;
+    width: 80%;
+    max-width: 600px;
+    text-align: center;
+    z-index: 10;
+}
+
+.transcript-text {
+    font-size: 1.8rem;
+    color: #e2e8f0;
+    font-family: 'Crimson Text', serif;
+    font-style: italic;
+    opacity: 1;
+    transition: opacity 2s ease;
+}
+
+.transcript-fading {
+    opacity: 0;
+}
+
+/* Controls */
+.voice-footer {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    z-index: 10;
+}
+
+.btn-activate-magic {
+    padding: 15px 40px;
+    background: rgba(212, 175, 55, 0.1);
+    color: gold;
+    border: 2px solid gold;
+    border-radius: 40px;
+    font-family: 'Cinzel', serif;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.btn-activate-magic:hover {
+    background: gold;
+    color: #05020a;
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+    transform: translateY(-2px);
+}
+
+.btn-activate-magic.active {
+    background: #ef4444;
+    border-color: #ef4444;
+    color: white;
+}
+
+.instruction-hint {
+    font-size: 0.9rem;
+    opacity: 0.6;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}

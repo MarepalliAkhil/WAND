@@ -1,0 +1,114 @@
+/* Home Page Responsiveness */
+@media (max-width: 768px) {
+  .magical-title {
+    font-size: 3.5rem !important;
+    letter-spacing: 6px !important;
+  }
+  
+  .subtitle {
+    font-size: 1.1rem !important;
+    padding: 0 1rem;
+  }
+  
+  .home-buttons-group {
+    flex-direction: column;
+    padding: 0 1.5rem;
+  }
+  
+  .magical-btn {
+    width: 100% !important;
+    min-width: unset !important;
+  }
+}
+
+/* Voice Mode Responsiveness */
+@media (max-width: 768px) {
+  .voice-title {
+    font-size: 2.2rem !important;
+  }
+  
+  .orb-container {
+    width: 220px !important;
+    height: 220px !important;
+  }
+  
+  .transcript-text {
+    font-size: 1.3rem !important;
+    padding: 0 1rem;
+  }
+  
+  .voice-instructions {
+    padding: 1rem !important;
+    margin: 1rem !important;
+  }
+  
+  .instruction-spells {
+    font-size: 0.9rem !important;
+  }
+}
+
+/* History & Profile Page Responsiveness */
+@media (max-width: 768px) {
+  .profile-container, .history-page {
+    padding: 1rem !important;
+  }
+  
+  .history-title, .profile-title {
+    font-size: 2.2rem !important;
+  }
+  
+  .history-card {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 15px;
+  }
+  
+  .spell-meta {
+    width: 100%;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+  }
+  
+  .profile-content {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Auth Pages (Login / Signup) Responsiveness */
+@media (max-width: 768px) {
+  .auth-container {
+    width: 100% !important;
+    padding: 1.5rem !important;
+  }
+  
+  .auth-card {
+    padding: 2rem 1.5rem !important;
+  }
+  
+  .auth-title {
+    font-size: 1.8rem !important;
+  }
+}
+
+/* Contact Page Responsiveness */
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 1.5rem !important;
+  }
+  
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Global Fixes */
+@media (max-width: 768px) {
+  .glass-card {
+    border-radius: 12px !important;
+  }
+  
+  body {
+    background-attachment: scroll !important; /* Fixed background lag on mobile */
+  }
+}

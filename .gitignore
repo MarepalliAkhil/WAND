@@ -1,0 +1,41 @@
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ========================
+# Python / Flask Backend
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+
+# ========================
+# Node / React Frontend
+# ========================
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# ========================
+# IDE & OS Files
+# ========================
+.vscode/settings.json
+.idea/
+Thumbs.db
+Desktop.ini
